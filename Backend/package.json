@@ -1,0 +1,17 @@
+{
+  "name": "osumare-tasks-api",
+  "version": "1.0.0",
+  "description": "Simple RESTful API for managing tasks using Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
