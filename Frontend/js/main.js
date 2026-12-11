@@ -1,4 +1,4 @@
-// Smooth scroll to the contact form from CTA buttons
+// Smooth scroll to the contact form from the CTA buttons
 const contactSection = document.getElementById("contact");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -13,7 +13,7 @@ document.querySelectorAll(".scroll-to-contact").forEach((link) => {
   });
 });
 
-// Fallback for browsers that do not support native exclusive <details name="...">
+// Fallback for browsers that dont support native exclusive <details name="...">
 if (!Object.hasOwn(HTMLDetailsElement.prototype, "name")) {
   document.addEventListener("toggle", (event) => {
     const item = event.target;

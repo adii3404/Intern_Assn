@@ -1,4 +1,4 @@
-/* Design tokens matching the Figma system */
+/* Design tokens as the Figma  */
 :root {
   --color-primary: #0078ff;
   --color-primary-hover: #0066db;
@@ -643,7 +643,7 @@ a {
   aspect-ratio: 600 / 464;
 }
 
-.testimonial-video > img {
+.testimonial-video>img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -795,7 +795,7 @@ a {
   transition: transform 0.2s ease;
 }
 
-.faq-item[open] > .faq-question {
+.faq-item[open]>.faq-question {
   background-color: var(--color-primary);
   color: var(--color-surface);
   box-shadow: 0 10px 7.5px rgba(0, 120, 255, 0.35);
